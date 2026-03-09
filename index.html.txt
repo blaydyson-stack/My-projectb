@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MoMo Payment – School Demo</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#eef2f7;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.card{
+    background:white;
+    width:350px;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+h2{text-align:center;}
+.demo{
+    background:#ffeeba;
+    color:#856404;
+    padding:10px;
+    font-size:13px;
+    border-radius:6px;
+    margin-bottom:15px;
+    text-align:center;
+}
+label{
+    font-weight:bold;
+    display:block;
+    margin-top:10px;
+}
+input{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+}
+button{
+    width:100%;
+    margin-top:18px;
+    padding:10px;
+    background:#ffcc00;
+    border:none;
+    font-size:16px;
+    cursor:pointer;
+}
+button:hover{background:#e6b800;}
+.result{
+    margin-top:15px;
+    text-align:center;
+    color:green;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>Mobile Money</h2>
+
+    <div class="demo">
+        ⚠️ SCHOOL PROJECT DEMO ONLY<br>
+        Do NOT enter real MoMo details
+    </div>
+
+    <label>Name on Number</label>
+    <input type="text" placeholder="e.g. Ama Mensah">
+
+    <label>Phone Number</label>
+    <input type="tel" placeholder="05XXXXXXXX">
+
+    <label>MoMo PIN</label>
+    <input type="password" placeholder="****">
+
+    <button onclick="fakePay()">Confirm Payment</button>
+
+    <div class="result" id="result"></div>
+</div>
+
+<script>
+function fakePay(){
+    document.getElementById("result").innerText =
+      "✔ Payment Simulation Successful (Demo)";
+}
+</script>
+
+</body>
+</html>
